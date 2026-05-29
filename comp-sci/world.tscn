@@ -1,8 +1,0 @@
-[gd_scene format=3 uid="uid://c6sq5vhqg8jss"]
-
-[node name="World" type="Node2D" unique_id=1873417922]
-
-[node name="Polygon2D" type="Polygon2D" parent="." unique_id=1201206635]
-position = Vector2(345, 101)
-color = Color(0.39607844, 0.78431374, 0.22352941, 1)
-polygon = PackedVector2Array(-345, -101, -345, 550, 810, 550, 809, -101, 528, 135, 426, 163, 244, 161, 219, 127, 100, 108, 203, 26, 205, 5, 809, -101)
