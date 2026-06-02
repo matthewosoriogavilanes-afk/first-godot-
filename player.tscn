@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bdqgj38gkyknq"]
+
+[ext_resource type="Texture2D" uid="uid://bqsgrwtobojmi" path="res://pixil-frame-0.png" id="1_4flbx"]
+
+[node name="Player" type="CharacterBody2D" unique_id=1691229051]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=377144249]
+texture = ExtResource("1_4flbx")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1659641363]
+polygon = PackedVector2Array(11, 11, 12, 41, 24, 42, 26, 49, 10, 50, 10, 43, -13, 43, -13, 50, -29, 50, -29, 41, -15, 41, -15, 13, -8, 9, -16, -2, -16, -9, -11, -17, -3, -20, 2, -20, 9, -15, 12, -7, 12, -1, 8, 5, 2, 9)

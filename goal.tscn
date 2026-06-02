@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bdy5w1f1fbnf7"]
+
+[ext_resource type="Script" uid="uid://dontmwrn3vp20" path="res://goal.gd" id="1_0qle8"]
+[ext_resource type="Texture2D" uid="uid://dgvrd338g5osl" path="res://goal.png" id="1_6k3qi"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0qle8"]
+size = Vector2(179, 272)
+
+[node name="Goal" type="Area2D" unique_id=510685300]
+position = Vector2(-193, -213)
+script = ExtResource("1_0qle8")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=195411671]
+position = Vector2(292, 282)
+texture = ExtResource("1_6k3qi")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=255149115]
+position = Vector2(292.5, 346)
+shape = SubResource("RectangleShape2D_0qle8")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
